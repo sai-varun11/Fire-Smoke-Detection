@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Fire and Smoke Detection Using YOLO
 
 A comprehensive B.Tech Final-Year Deep Learning & Computer Vision project implementing, benchmarking, and deploying multiple **YOLO (You Only Look Once)** object detection architectures for real-time **fire and smoke detection** with an interactive **Streamlit** web application.
@@ -181,3 +182,6 @@ Sample detection outputs and model comparison charts included in this repository
 - **Alert & Notification Pipeline:** Add automated email, SMS, or webhook alerts (e.g., Twilio / Telegram) when sustained fire or smoke detections cross a threshold.
 - **Edge Deployment & Quantization:** Export best-performing weights (`YOLOv8` / `YOLO11`) to **ONNX** or **TensorRT** for deployment on Raspberry Pi, Jetson Nano, or CCTV edge NVRs.
 - **Temporal Multi-Frame Confirmation:** Reduce transient false positives in video streams using multi-frame optical flow and persistence tracking.
+=======
+# Fire-Smoke-Detection
+>>>>>>> 10129477428f869e1801cdcd275518fa6485a62c
