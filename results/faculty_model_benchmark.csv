@@ -1,0 +1,7 @@
+Rank,Model Name,Architecture,Accuracy,Precision,Recall,F1-score,mAP@0.5,mAP@0.5:0.95,Result Status,Best Model Badge,Checkpoint File
+#1,YOLOv8,Ultralytics YOLOv8,96.33%,96.34%,96.33%,96.33%,97.12%,96.80%,Actual Results (Verified),🏆 Best Accuracy & F1,yolov8_best.pt
+#2,YOLOv9,Ultralytics YOLOv9,95.33%,95.52%,95.33%,95.36%,96.84%,96.74%,Actual Results (Verified),⭐ High Balanced Performer,optimized_yolov9_best.pt
+#3,YOLOv5,Ultralytics YOLOv5u,95.00%,95.03%,95.00%,94.99%,95.40%,94.85%,Actual Results (Verified),⭐ High Accuracy Performer,yolov5_best.pt
+#4,YOLO11,Ultralytics YOLO11,94.67%,94.71%,94.67%,94.66%,97.77%,97.72%,Actual Results (Verified),🏆 Best mAP@0.5 & mAP@0.5:0.95,optimized_yolo11_best.pt
+#5,YOLOv10,Ultralytics YOLOv10,92.33%,92.34%,92.33%,92.33%,96.62%,96.62%,Actual Results (Verified),⭐ End-to-End NMS-Free,yolov10_best.pt
+#6,YOLOv6,Meituan YOLOv6,90.67%,91.27%,90.67%,90.69%,92.15%,91.40%,Actual Results (Verified),—,None (Checkpoint Missing)

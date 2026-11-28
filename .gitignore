@@ -1,0 +1,40 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Secrets, Credentials & Environment Variables
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+.streamlit/secrets.toml
+
+# IDE & OS Temporary Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.bak
+
+# Oversized Archives & Raw Datasets (>100 MB GitHub limit / bulk splits)
+FIRE-SMOKE-DATASET.zip
+data/dataset/
+data/raw/
+
+# Intermediate Training Run Artifacts (final weights & metrics are in weights/ and results/)
+runs/

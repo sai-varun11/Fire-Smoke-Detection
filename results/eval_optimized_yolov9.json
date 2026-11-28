@@ -1,0 +1,22 @@
+{
+    "name": "YOLOv9 (Optimized)",
+    "base_model": "YOLOv9",
+    "key": "yolov9_optimized",
+    "architecture": "Ultralytics YOLOv9",
+    "checkpoint": "D:\\DL\\weights\\optimized_yolov9_best.pt",
+    "model_size_mb": 4.62,
+    "completed_epochs": 10,
+    "training_time": "13m 6s",
+    "training_seconds": 786.11,
+    "precision": 0.5792,
+    "recall": 0.7811,
+    "f1_score": 0.6652,
+    "map50": 0.8092,
+    "map50_95": 0.7762,
+    "fire_ap": 0.9176,
+    "smoke_ap": 0.7008,
+    "inference_ms": 93.11,
+    "fps": 10.74,
+    "target_achievement": "BELOW TARGET",
+    "is_optimized": true
+}

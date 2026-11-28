@@ -1,0 +1,13 @@
+{
+    "model": "YOLOv9",
+    "key": "yolov9",
+    "framework": "Ultralytics YOLOv9",
+    "status": "Success",
+    "completed_epochs": 50,
+    "requested_epochs": 50,
+    "training_time_seconds": 1516.35,
+    "best_checkpoint": "D:\\DL\\weights\\yolov9_best.pt",
+    "run_dir": "D:\\DL\\runs\\detect\\train_yolov9",
+    "data_yaml": "d:\\DL\\data_reduced.yaml",
+    "reason": null
+}

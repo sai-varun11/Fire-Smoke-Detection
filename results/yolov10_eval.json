@@ -1,0 +1,18 @@
+{
+    "model_name": "yolov10",
+    "checkpoint": "D:\\DL\\weights\\yolov10_best.pt",
+    "split": "test",
+    "precision": 0.3651,
+    "recall": 0.6667,
+    "f1_score": 0.4718,
+    "mAP50": 0.3806,
+    "mAP50_95": 0.3704,
+    "fire_ap50": 0.5,
+    "smoke_ap50": 0.2613,
+    "fire_ap50_95": 0.4835,
+    "smoke_ap50_95": 0.2573,
+    "inference_ms": 89.72,
+    "fps": 11.15,
+    "model_size_mb": 5.55,
+    "evaluation_dataset": "dataset_reduced (test split, 9 images)"
+}

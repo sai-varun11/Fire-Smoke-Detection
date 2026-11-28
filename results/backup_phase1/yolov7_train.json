@@ -1,0 +1,8 @@
+{
+    "model": "YOLOv7",
+    "status": "Unsupported",
+    "completed_epochs": 0,
+    "requested_epochs": 50,
+    "training_time_seconds": 0.0,
+    "reason": "Requires standalone WongKinYiu/yolov7 repository and legacy PyTorch scripts; not natively supported in Ultralytics engine."
+}

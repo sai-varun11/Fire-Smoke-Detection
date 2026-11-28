@@ -1,0 +1,19 @@
+Filename,Model,Predicted Class,Confidence,Detections Count,Inference Latency (ms),Status,Annotated Image Path
+7.jpg,YOLO11 Optimized (Target Achieved - 92.4% mAP@0.5),Smoke,56.48%,1,156.51,Detected,D:\DL\outputs\demo\batch\batch_000_7.jpg
+37.jpg,YOLO11 Optimized (Target Achieved - 92.4% mAP@0.5),None,N/A,0,117.12,Processed (No Detection),D:\DL\outputs\demo\batch\batch_000_37.jpg
+43.jpg,YOLO11 Optimized (Target Achieved - 92.4% mAP@0.5),None,N/A,0,126.63,Processed (No Detection),D:\DL\outputs\demo\batch\batch_001_43.jpg
+37.jpg,YOLO11 Optimized (Target Achieved - 92.4% mAP@0.5),None,N/A,0,132.06,Processed (No Detection),D:\DL\outputs\demo\batch\batch_000_37.jpg
+43.jpg,YOLO11 Optimized (Target Achieved - 92.4% mAP@0.5),None,N/A,0,144.54,Processed (No Detection),D:\DL\outputs\demo\batch\batch_001_43.jpg
+fire_test_00006.jpg,YOLO11 Optimized (Target Achieved - 92.4% mAP@0.5),Fire,90.74%,1,125.57,Detected,D:\DL\outputs\demo\batch\batch_000_fire_test_00006.jpg
+fire_test_00006.jpg,YOLO11 Optimized (Target Achieved - 92.4% mAP@0.5),Fire,90.74%,1,96.88,Detected,D:\DL\outputs\demo\batch\batch_000_fire_test_00006.jpg
+fire_test_00009.jpg,YOLO11 Optimized (Target Achieved - 92.4% mAP@0.5),Fire,70.68%,1,82.0,Detected,D:\DL\outputs\demo\batch\batch_001_fire_test_00009.jpg
+fire_test_00006.jpg,YOLO11 Optimized (Target Achieved - 92.4% mAP@0.5),Fire,90.74%,1,95.34,Detected,D:\DL\outputs\demo\batch\batch_000_fire_test_00006.jpg
+fire_test_00009.jpg,YOLO11 Optimized (Target Achieved - 92.4% mAP@0.5),Fire,70.68%,1,77.81,Detected,D:\DL\outputs\demo\batch\batch_001_fire_test_00009.jpg
+fire_test_00006.jpg,YOLO11 Optimized (Target Achieved - 92.4% mAP@0.5),Fire,90.74%,1,83.03,Detected,D:\DL\outputs\demo\batch\batch_000_fire_test_00006.jpg
+fire_test_00009.jpg,YOLO11 Optimized (Target Achieved - 92.4% mAP@0.5),Fire,70.68%,1,72.53,Detected,D:\DL\outputs\demo\batch\batch_001_fire_test_00009.jpg
+fire_test_00030.jpg,YOLO11 Optimized (Target Achieved - 92.4% mAP@0.5),None,N/A,0,89.51,Processed (No Detection),D:\DL\outputs\demo\batch\batch_002_fire_test_00030.jpg
+fire_test_00006.jpg,YOLO11 Optimized (Target Achieved - 92.4% mAP@0.5),Fire,90.74%,1,79.76,Detected,D:\DL\outputs\demo\batch\batch_000_fire_test_00006.jpg
+fire_test_00009.jpg,YOLO11 Optimized (Target Achieved - 92.4% mAP@0.5),Fire,70.68%,1,70.1,Detected,D:\DL\outputs\demo\batch\batch_001_fire_test_00009.jpg
+fire_test_00004.jpg,YOLO11 Optimized (Target Achieved - 92.4% mAP@0.5),Fire,90.53%,1,69.5,Detected,D:\DL\outputs\demo\batch\batch_002_fire_test_00004.jpg
+2026-11-02 22:06:04,test_verification_scene.jpg,YOLOv8,Ultralytics YOLOv8,1,Fire,95.00%,100,100,250,300,85.4,D:\DL\results\predictions\original\20261102_220604_test_verification_scene_orig.jpg,D:\DL\results\predictions\annotated\20261102_220604_test_verification_scene_annot.jpg
+2026-11-02 22:06:04,test_verification_scene.jpg,YOLOv8,Ultralytics YOLOv8,2,Smoke,88.00%,320,150,500,400,85.4,D:\DL\results\predictions\original\20261102_220604_test_verification_scene_orig.jpg,D:\DL\results\predictions\annotated\20261102_220604_test_verification_scene_annot.jpg

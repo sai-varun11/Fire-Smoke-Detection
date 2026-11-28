@@ -1,0 +1,18 @@
+{
+    "model_name": "yolov9",
+    "checkpoint": "D:\\DL\\weights\\yolov9_best.pt",
+    "split": "val",
+    "precision": 0.5446,
+    "recall": 0.8333,
+    "mAP50": 0.8919,
+    "mAP50_95": 0.8176,
+    "fire_ap50": 0.995,
+    "smoke_ap50": 0.7888,
+    "inference_ms": 127.89,
+    "fps": 7.82,
+    "model_size_mb": 4.63,
+    "test_mAP50": 0.5262,
+    "test_mAP50_95": 0.5098,
+    "test_precision": 0.5901,
+    "test_recall": 0.6236
+}

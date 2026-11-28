@@ -1,0 +1,13 @@
+{
+    "model": "YOLO26",
+    "key": "yolo26",
+    "framework": "Ultralytics YOLO26",
+    "status": "Success",
+    "completed_epochs": 50,
+    "requested_epochs": 50,
+    "training_time_seconds": 1299.7,
+    "best_checkpoint": "D:\\DL\\weights\\yolo26_best.pt",
+    "run_dir": "D:\\DL\\runs\\detect\\train_yolo26",
+    "data_yaml": "d:\\DL\\data_reduced.yaml",
+    "reason": null
+}

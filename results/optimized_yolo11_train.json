@@ -1,0 +1,12 @@
+{
+    "model": "YOLO11",
+    "key": "yolo11",
+    "architecture": "Ultralytics YOLO11",
+    "status": "Success",
+    "completed_epochs": 50,
+    "training_time_seconds": 5788.89,
+    "best_checkpoint": "D:\\DL\\weights\\optimized_yolo11_best.pt",
+    "run_dir": "D:\\DL\\runs\\optimized\\yolo11",
+    "data_yaml": "D:\\DL\\data_optimized.yaml",
+    "reason": null
+}

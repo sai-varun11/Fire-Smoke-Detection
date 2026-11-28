@@ -1,0 +1,22 @@
+{
+    "name": "YOLOv5 (Optimized)",
+    "base_model": "YOLOv5",
+    "key": "yolov5_optimized",
+    "architecture": "Ultralytics YOLOv5u",
+    "checkpoint": "D:\\DL\\weights\\optimized_yolov5_best.pt",
+    "model_size_mb": 5.27,
+    "completed_epochs": 10,
+    "training_time": "8m 45s",
+    "training_seconds": 525.78,
+    "precision": 0.6822,
+    "recall": 0.75,
+    "f1_score": 0.7145,
+    "map50": 0.6985,
+    "map50_95": 0.6453,
+    "fire_ap": 0.5911,
+    "smoke_ap": 0.8059,
+    "inference_ms": 103.42,
+    "fps": 9.67,
+    "target_achievement": "BELOW TARGET",
+    "is_optimized": true
+}

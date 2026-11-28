@@ -1,0 +1,11 @@
+Model,Architecture,Status,Checkpoint Available,Completed Epochs,Precision,Recall,F1-Score,mAP@0.5,mAP@0.5:0.95,Fire AP,Smoke AP,Model Size,Training Time,Evaluation Dataset,Notes
+YOLO11,Ultralytics YOLO11,Evaluated,Yes,50,74.72%,80.36%,77.44%,83.00%,83.00%,66.50%,99.50%,5.25 MB,21m 26s,"dataset_reduced (test split, 9 images)","Best verified model on test split across mAP@0.5, mAP@0.5:0.95, and F1-Score."
+YOLOv8,Ultralytics YOLOv8,Evaluated,Yes,50,66.16%,70.04%,68.04%,74.75%,74.75%,66.50%,83.00%,6.21 MB,55m 31s,"dataset_reduced (test split, 9 images)","Strong, balanced performer on test split; second-highest mAP@0.5:0.95."
+YOLO26,Ultralytics YOLO26,Evaluated,Yes,50,48.08%,83.33%,60.98%,56.83%,53.01%,30.66%,83.00%,5.21 MB,21m 39s,"dataset_reduced (test split, 9 images)",Fastest inference throughput on CPU (14.28 FPS). High recall on smoke.
+YOLOv9,Ultralytics YOLOv9,Evaluated,Yes,50,59.01%,62.36%,60.63%,52.62%,50.98%,27.75%,77.50%,4.63 MB,25m 16s,"dataset_reduced (test split, 9 images)",Smallest model checkpoint size (4.63 MB). Moderate detection accuracy.
+YOLOv5,Ultralytics YOLOv5u,Evaluated,Yes,50,43.02%,33.33%,37.56%,49.43%,40.51%,22.46%,76.40%,5.27 MB,14m 1s,"dataset_reduced (test split, 9 images)",Fastest training duration (14m 1s on CPU). Moderate overall detection accuracy.
+YOLOv10,Ultralytics YOLOv10,Evaluated,Yes,50,36.51%,66.67%,47.18%,38.06%,37.04%,50.00%,26.13%,5.55 MB,22m 5s,"dataset_reduced (test split, 9 images)",Overfit to validation set (99.5% on val vs 38.06% on test). Requires regularized training.
+YOLOv12,Ultralytics YOLOv12,Evaluated,Yes,50,10.35%,83.33%,18.41%,20.53%,10.44%,18.65%,22.41%,5.3 MB,41m 6s,"dataset_reduced (test split, 9 images)","High recall (83.33%) but low precision (10.35%), indicating frequent false-positive bounding boxes."
+YOLOv6,Meituan YOLOv6,Unsupported,No,0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Unsupported in Ultralytics engine; requires standalone Meituan YOLOv6 git repository.
+YOLOv7,Official YOLOv7,Unsupported,No,0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Unsupported in Ultralytics engine; requires standalone WongKinYiu/yolov7 repository.
+YOLOv13,Non-existent / Unreleased,Unsupported,No,0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,"Unsupported; YOLOv13 has no published paper, repository, or official weights in the CV community."

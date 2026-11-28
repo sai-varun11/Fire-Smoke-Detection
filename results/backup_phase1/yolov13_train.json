@@ -1,0 +1,8 @@
+{
+    "model": "YOLOv13",
+    "status": "Unsupported",
+    "completed_epochs": 0,
+    "requested_epochs": 50,
+    "training_time_seconds": 0.0,
+    "reason": "YOLOv13 has no official release or published model weights."
+}

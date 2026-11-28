@@ -1,0 +1,13 @@
+{
+    "model": "YOLOv12",
+    "key": "yolo12",
+    "framework": "Ultralytics YOLOv12",
+    "status": "Success",
+    "completed_epochs": 50,
+    "requested_epochs": 50,
+    "training_time_seconds": 2466.24,
+    "best_checkpoint": "D:\\DL\\weights\\yolo12_best.pt",
+    "run_dir": "D:\\DL\\runs\\detect\\train_yolo12",
+    "data_yaml": "d:\\DL\\data_reduced.yaml",
+    "reason": null
+}

@@ -1,0 +1,18 @@
+{
+    "model_name": "yolo26",
+    "checkpoint": "D:\\DL\\weights\\yolo26_best.pt",
+    "split": "val",
+    "precision": 0.5648,
+    "recall": 0.9971,
+    "mAP50": 0.9125,
+    "mAP50_95": 0.7911,
+    "fire_ap50": 0.995,
+    "smoke_ap50": 0.83,
+    "inference_ms": 97.06,
+    "fps": 10.3,
+    "model_size_mb": 5.21,
+    "test_mAP50": 0.5683,
+    "test_mAP50_95": 0.5301,
+    "test_precision": 0.4808,
+    "test_recall": 0.8333
+}

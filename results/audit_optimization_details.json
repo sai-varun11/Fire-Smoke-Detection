@@ -1,0 +1,104 @@
+{
+    "hardware": {
+        "os": "win32",
+        "python": "3.12.3",
+        "cpu_cores": 4,
+        "cpu_img_inference_ms": 91.0
+    },
+    "full_dataset": {
+        "yaml": "D:\\DL\\data.yaml",
+        "root": "D:\\DL\\data\\dataset",
+        "classes": {
+            "0": "fire",
+            "1": "smoke"
+        },
+        "nc": 2,
+        "splits": {
+            "train": {
+                "images_count": 2160,
+                "labels_count": 2160,
+                "instances_fire": 720,
+                "instances_smoke": 720,
+                "background_images": 720,
+                "corrupt_images": [],
+                "missing_labels": [],
+                "box_mean_w": 1.0,
+                "box_mean_h": 1.0
+            },
+            "val": {
+                "images_count": 540,
+                "labels_count": 540,
+                "instances_fire": 180,
+                "instances_smoke": 180,
+                "background_images": 180,
+                "corrupt_images": [],
+                "missing_labels": [],
+                "box_mean_w": 1.0,
+                "box_mean_h": 1.0
+            },
+            "test": {
+                "images_count": 300,
+                "labels_count": 300,
+                "instances_fire": 100,
+                "instances_smoke": 100,
+                "background_images": 100,
+                "corrupt_images": [],
+                "missing_labels": [],
+                "box_mean_w": 1.0,
+                "box_mean_h": 1.0
+            }
+        },
+        "duplicates_across_splits": 69,
+        "corrupt_images": 0,
+        "invalid_boxes": 0,
+        "missing_labels": 0
+    },
+    "reduced_dataset": {
+        "yaml": "D:\\DL\\data_reduced.yaml",
+        "root": "D:\\DL\\data\\dataset_reduced",
+        "classes": {
+            "0": "fire",
+            "1": "smoke"
+        },
+        "nc": 2,
+        "splits": {
+            "train": {
+                "images_count": 18,
+                "labels_count": 18,
+                "instances_fire": 6,
+                "instances_smoke": 6,
+                "background_images": 6,
+                "corrupt_images": [],
+                "missing_labels": [],
+                "box_mean_w": 1.0,
+                "box_mean_h": 1.0
+            },
+            "val": {
+                "images_count": 9,
+                "labels_count": 9,
+                "instances_fire": 3,
+                "instances_smoke": 3,
+                "background_images": 3,
+                "corrupt_images": [],
+                "missing_labels": [],
+                "box_mean_w": 1.0,
+                "box_mean_h": 1.0
+            },
+            "test": {
+                "images_count": 9,
+                "labels_count": 9,
+                "instances_fire": 3,
+                "instances_smoke": 3,
+                "background_images": 3,
+                "corrupt_images": [],
+                "missing_labels": [],
+                "box_mean_w": 1.0,
+                "box_mean_h": 1.0
+            }
+        },
+        "duplicates_across_splits": 0,
+        "corrupt_images": 0,
+        "invalid_boxes": 0,
+        "missing_labels": 0
+    }
+}

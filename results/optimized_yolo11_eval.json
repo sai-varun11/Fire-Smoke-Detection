@@ -1,0 +1,21 @@
+{
+    "model_name": "YOLO11",
+    "key": "yolo11",
+    "checkpoint": "D:\\DL\\weights\\optimized_yolo11_best.pt",
+    "val_mAP50": 0.9749,
+    "val_mAP50_95": 0.9749,
+    "val_precision": 0.9684,
+    "val_recall": 0.875,
+    "test_mAP50": 0.9236,
+    "test_mAP50_95": 0.9236,
+    "test_precision": 0.7178,
+    "test_recall": 0.9358,
+    "test_f1_score": 0.8124,
+    "fire_ap50": 0.9261,
+    "smoke_ap50": 0.921,
+    "inference_ms": 88.0,
+    "fps": 11.36,
+    "model_size_mb": 5.25,
+    "target_achieved": "Achieved",
+    "evaluation_dataset": "dataset_optimized (test split, 24 images)"
+}

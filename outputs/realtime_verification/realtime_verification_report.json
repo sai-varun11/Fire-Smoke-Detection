@@ -1,0 +1,970 @@
+{
+    "1_standard_fire": {
+        "description": "Standard prominent fire flame",
+        "image": "fire_train_00028.jpg",
+        "predictions": {
+            "YOLO11_Optimized": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.928,
+                        "bbox_xyxy": [
+                            0.8,
+                            0.0,
+                            298.6,
+                            168.0
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\1_standard_fire\\YOLO11_Optimized.jpg"
+            },
+            "YOLOv8": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.986,
+                        "bbox_xyxy": [
+                            0.0,
+                            0.3,
+                            299.6,
+                            165.3
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\1_standard_fire\\YOLOv8.jpg"
+            },
+            "YOLO26_Optimized": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.796,
+                        "bbox_xyxy": [
+                            0.0,
+                            0.0,
+                            300.0,
+                            168.0
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\1_standard_fire\\YOLO26_Optimized.jpg"
+            },
+            "YOLOv5_Optimized": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.407,
+                        "bbox_xyxy": [
+                            0.5,
+                            1.2,
+                            294.2,
+                            168.0
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\1_standard_fire\\YOLOv5_Optimized.jpg"
+            },
+            "YOLOv9": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.854,
+                        "bbox_xyxy": [
+                            0.0,
+                            1.6,
+                            300.0,
+                            168.0
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\1_standard_fire\\YOLOv9.jpg"
+            },
+            "YOLOv10": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "smoke",
+                        "class_id": 1,
+                        "confidence": 0.576,
+                        "bbox_xyxy": [
+                            2.1,
+                            0.9,
+                            246.7,
+                            168.0
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\1_standard_fire\\YOLOv10.jpg"
+            },
+            "YOLOv12": {
+                "count": 3,
+                "boxes": [
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.689,
+                        "bbox_xyxy": [
+                            0.7,
+                            0.3,
+                            212.0,
+                            166.1
+                        ]
+                    },
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.348,
+                        "bbox_xyxy": [
+                            30.6,
+                            0.0,
+                            300.0,
+                            168.0
+                        ]
+                    },
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.279,
+                        "bbox_xyxy": [
+                            10.7,
+                            0.0,
+                            300.0,
+                            91.4
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\1_standard_fire\\YOLOv12.jpg"
+            }
+        }
+    },
+    "2_diffuse_smoke": {
+        "description": "Dense diffuse smoke plume",
+        "image": "smoke_train_00028.jpg",
+        "predictions": {
+            "YOLO11_Optimized": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "smoke",
+                        "class_id": 1,
+                        "confidence": 0.933,
+                        "bbox_xyxy": [
+                            0.0,
+                            0.0,
+                            297.1,
+                            168.0
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\2_diffuse_smoke\\YOLO11_Optimized.jpg"
+            },
+            "YOLOv8": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "smoke",
+                        "class_id": 1,
+                        "confidence": 0.978,
+                        "bbox_xyxy": [
+                            0.0,
+                            1.0,
+                            299.6,
+                            164.6
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\2_diffuse_smoke\\YOLOv8.jpg"
+            },
+            "YOLO26_Optimized": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "smoke",
+                        "class_id": 1,
+                        "confidence": 0.371,
+                        "bbox_xyxy": [
+                            11.5,
+                            0.0,
+                            300.0,
+                            167.8
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\2_diffuse_smoke\\YOLO26_Optimized.jpg"
+            },
+            "YOLOv5_Optimized": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "smoke",
+                        "class_id": 1,
+                        "confidence": 0.465,
+                        "bbox_xyxy": [
+                            4.2,
+                            0.9,
+                            300.0,
+                            167.8
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\2_diffuse_smoke\\YOLOv5_Optimized.jpg"
+            },
+            "YOLOv9": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.866,
+                        "bbox_xyxy": [
+                            0.0,
+                            1.7,
+                            300.0,
+                            167.5
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\2_diffuse_smoke\\YOLOv9.jpg"
+            },
+            "YOLOv10": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "smoke",
+                        "class_id": 1,
+                        "confidence": 0.735,
+                        "bbox_xyxy": [
+                            4.2,
+                            1.1,
+                            297.6,
+                            167.7
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\2_diffuse_smoke\\YOLOv10.jpg"
+            },
+            "YOLOv12": {
+                "count": 3,
+                "boxes": [
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.634,
+                        "bbox_xyxy": [
+                            15.9,
+                            8.0,
+                            300.0,
+                            138.6
+                        ]
+                    },
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.428,
+                        "bbox_xyxy": [
+                            0.0,
+                            0.0,
+                            260.8,
+                            168.0
+                        ]
+                    },
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.351,
+                        "bbox_xyxy": [
+                            0.6,
+                            0.0,
+                            187.2,
+                            168.0
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\2_diffuse_smoke\\YOLOv12.jpg"
+            }
+        }
+    },
+    "3_small_flame": {
+        "description": "Small localized flame / incipient fire",
+        "image": "fire_train_00030.jpg",
+        "predictions": {
+            "YOLO11_Optimized": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.655,
+                        "bbox_xyxy": [
+                            0.0,
+                            0.7,
+                            282.7,
+                            177.0
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\3_small_flame\\YOLO11_Optimized.jpg"
+            },
+            "YOLOv8": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.867,
+                        "bbox_xyxy": [
+                            0.0,
+                            0.0,
+                            282.6,
+                            173.2
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\3_small_flame\\YOLOv8.jpg"
+            },
+            "YOLO26_Optimized": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.536,
+                        "bbox_xyxy": [
+                            0.0,
+                            0.0,
+                            284.0,
+                            177.0
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\3_small_flame\\YOLO26_Optimized.jpg"
+            },
+            "YOLOv5_Optimized": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.339,
+                        "bbox_xyxy": [
+                            0.0,
+                            0.0,
+                            281.3,
+                            177.0
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\3_small_flame\\YOLOv5_Optimized.jpg"
+            },
+            "YOLOv9": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.93,
+                        "bbox_xyxy": [
+                            0.0,
+                            2.2,
+                            240.6,
+                            176.1
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\3_small_flame\\YOLOv9.jpg"
+            },
+            "YOLOv10": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.712,
+                        "bbox_xyxy": [
+                            1.9,
+                            3.5,
+                            198.1,
+                            175.4
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\3_small_flame\\YOLOv10.jpg"
+            },
+            "YOLOv12": {
+                "count": 3,
+                "boxes": [
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.645,
+                        "bbox_xyxy": [
+                            0.0,
+                            3.1,
+                            208.6,
+                            172.2
+                        ]
+                    },
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.494,
+                        "bbox_xyxy": [
+                            0.0,
+                            0.0,
+                            275.6,
+                            97.2
+                        ]
+                    },
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.329,
+                        "bbox_xyxy": [
+                            52.0,
+                            0.0,
+                            284.0,
+                            177.0
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\3_small_flame\\YOLOv12.jpg"
+            }
+        }
+    },
+    "4_multiple_fire": {
+        "description": "Multiple dispersed fire regions",
+        "image": "fire_train_00033.jpg",
+        "predictions": {
+            "YOLO11_Optimized": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.904,
+                        "bbox_xyxy": [
+                            0.0,
+                            0.0,
+                            301.0,
+                            167.0
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\4_multiple_fire\\YOLO11_Optimized.jpg"
+            },
+            "YOLOv8": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.99,
+                        "bbox_xyxy": [
+                            0.0,
+                            0.0,
+                            300.8,
+                            164.7
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\4_multiple_fire\\YOLOv8.jpg"
+            },
+            "YOLO26_Optimized": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.696,
+                        "bbox_xyxy": [
+                            0.0,
+                            0.0,
+                            301.0,
+                            167.0
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\4_multiple_fire\\YOLO26_Optimized.jpg"
+            },
+            "YOLOv5_Optimized": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.737,
+                        "bbox_xyxy": [
+                            0.8,
+                            0.0,
+                            295.5,
+                            166.6
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\4_multiple_fire\\YOLOv5_Optimized.jpg"
+            },
+            "YOLOv9": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.641,
+                        "bbox_xyxy": [
+                            0.0,
+                            1.3,
+                            301.0,
+                            167.0
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\4_multiple_fire\\YOLOv9.jpg"
+            },
+            "YOLOv10": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "smoke",
+                        "class_id": 1,
+                        "confidence": 0.309,
+                        "bbox_xyxy": [
+                            2.1,
+                            0.6,
+                            224.6,
+                            165.5
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\4_multiple_fire\\YOLOv10.jpg"
+            },
+            "YOLOv12": {
+                "count": 4,
+                "boxes": [
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.695,
+                        "bbox_xyxy": [
+                            0.7,
+                            0.0,
+                            210.9,
+                            158.6
+                        ]
+                    },
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.413,
+                        "bbox_xyxy": [
+                            0.0,
+                            0.0,
+                            285.6,
+                            167.0
+                        ]
+                    },
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.371,
+                        "bbox_xyxy": [
+                            27.0,
+                            0.0,
+                            301.0,
+                            110.7
+                        ]
+                    },
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.257,
+                        "bbox_xyxy": [
+                            41.5,
+                            156.5,
+                            228.5,
+                            167.0
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\4_multiple_fire\\YOLOv12.jpg"
+            }
+        }
+    },
+    "5_smoke_without_fire": {
+        "description": "Pure smoke scenario without visible flames",
+        "image": "smoke_train_00031.jpg",
+        "predictions": {
+            "YOLO11_Optimized": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "smoke",
+                        "class_id": 1,
+                        "confidence": 0.607,
+                        "bbox_xyxy": [
+                            0.0,
+                            0.0,
+                            223.0,
+                            226.0
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\5_smoke_without_fire\\YOLO11_Optimized.jpg"
+            },
+            "YOLOv8": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "smoke",
+                        "class_id": 1,
+                        "confidence": 0.994,
+                        "bbox_xyxy": [
+                            0.0,
+                            13.1,
+                            223.0,
+                            226.0
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\5_smoke_without_fire\\YOLOv8.jpg"
+            },
+            "YOLO26_Optimized": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "smoke",
+                        "class_id": 1,
+                        "confidence": 0.688,
+                        "bbox_xyxy": [
+                            1.7,
+                            2.3,
+                            223.0,
+                            226.0
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\5_smoke_without_fire\\YOLO26_Optimized.jpg"
+            },
+            "YOLOv5_Optimized": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "smoke",
+                        "class_id": 1,
+                        "confidence": 0.421,
+                        "bbox_xyxy": [
+                            4.3,
+                            1.1,
+                            223.0,
+                            226.0
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\5_smoke_without_fire\\YOLOv5_Optimized.jpg"
+            },
+            "YOLOv9": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.643,
+                        "bbox_xyxy": [
+                            0.0,
+                            0.2,
+                            223.0,
+                            218.7
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\5_smoke_without_fire\\YOLOv9.jpg"
+            },
+            "YOLOv10": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "smoke",
+                        "class_id": 1,
+                        "confidence": 0.901,
+                        "bbox_xyxy": [
+                            3.6,
+                            1.6,
+                            219.9,
+                            193.8
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\5_smoke_without_fire\\YOLOv10.jpg"
+            },
+            "YOLOv12": {
+                "count": 3,
+                "boxes": [
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.713,
+                        "bbox_xyxy": [
+                            29.3,
+                            0.0,
+                            223.0,
+                            178.6
+                        ]
+                    },
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.325,
+                        "bbox_xyxy": [
+                            0.0,
+                            0.0,
+                            157.5,
+                            138.0
+                        ]
+                    },
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.26,
+                        "bbox_xyxy": [
+                            0.0,
+                            0.0,
+                            208.8,
+                            74.7
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\5_smoke_without_fire\\YOLOv12.jpg"
+            }
+        }
+    },
+    "6_neutral_background": {
+        "description": "Clean scene with no fire and no smoke (negative control)",
+        "image": "neutral_train_00028.jpg",
+        "predictions": {
+            "YOLO11_Optimized": {
+                "count": 0,
+                "boxes": [],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\6_neutral_background\\YOLO11_Optimized.jpg"
+            },
+            "YOLOv8": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "smoke",
+                        "class_id": 1,
+                        "confidence": 0.298,
+                        "bbox_xyxy": [
+                            0.0,
+                            266.0,
+                            498.8,
+                            346.9
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\6_neutral_background\\YOLOv8.jpg"
+            },
+            "YOLO26_Optimized": {
+                "count": 0,
+                "boxes": [],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\6_neutral_background\\YOLO26_Optimized.jpg"
+            },
+            "YOLOv5_Optimized": {
+                "count": 1,
+                "boxes": [
+                    {
+                        "class": "smoke",
+                        "class_id": 1,
+                        "confidence": 0.279,
+                        "bbox_xyxy": [
+                            0.0,
+                            0.0,
+                            154.0,
+                            323.1
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\6_neutral_background\\YOLOv5_Optimized.jpg"
+            },
+            "YOLOv9": {
+                "count": 4,
+                "boxes": [
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.403,
+                        "bbox_xyxy": [
+                            165.1,
+                            271.1,
+                            500.0,
+                            347.0
+                        ]
+                    },
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.27,
+                        "bbox_xyxy": [
+                            294.6,
+                            0.0,
+                            495.8,
+                            113.9
+                        ]
+                    },
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.264,
+                        "bbox_xyxy": [
+                            422.7,
+                            0.0,
+                            500.0,
+                            345.8
+                        ]
+                    },
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.263,
+                        "bbox_xyxy": [
+                            0.0,
+                            0.0,
+                            447.1,
+                            176.9
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\6_neutral_background\\YOLOv9.jpg"
+            },
+            "YOLOv10": {
+                "count": 5,
+                "boxes": [
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.582,
+                        "bbox_xyxy": [
+                            91.6,
+                            0.0,
+                            497.3,
+                            109.4
+                        ]
+                    },
+                    {
+                        "class": "smoke",
+                        "class_id": 1,
+                        "confidence": 0.489,
+                        "bbox_xyxy": [
+                            277.3,
+                            60.8,
+                            500.0,
+                            282.0
+                        ]
+                    },
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.356,
+                        "bbox_xyxy": [
+                            279.4,
+                            89.2,
+                            500.0,
+                            281.4
+                        ]
+                    },
+                    {
+                        "class": "smoke",
+                        "class_id": 1,
+                        "confidence": 0.335,
+                        "bbox_xyxy": [
+                            170.8,
+                            0.0,
+                            500.0,
+                            109.6
+                        ]
+                    },
+                    {
+                        "class": "smoke",
+                        "class_id": 1,
+                        "confidence": 0.326,
+                        "bbox_xyxy": [
+                            0.4,
+                            6.6,
+                            113.6,
+                            267.7
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\6_neutral_background\\YOLOv10.jpg"
+            },
+            "YOLOv12": {
+                "count": 5,
+                "boxes": [
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.509,
+                        "bbox_xyxy": [
+                            0.0,
+                            0.0,
+                            458.1,
+                            167.0
+                        ]
+                    },
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.469,
+                        "bbox_xyxy": [
+                            79.5,
+                            0.0,
+                            500.0,
+                            346.8
+                        ]
+                    },
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.378,
+                        "bbox_xyxy": [
+                            1.2,
+                            226.8,
+                            419.1,
+                            342.5
+                        ]
+                    },
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.308,
+                        "bbox_xyxy": [
+                            0.0,
+                            0.0,
+                            341.6,
+                            100.6
+                        ]
+                    },
+                    {
+                        "class": "fire",
+                        "class_id": 0,
+                        "confidence": 0.261,
+                        "bbox_xyxy": [
+                            0.0,
+                            46.7,
+                            435.2,
+                            295.2
+                        ]
+                    }
+                ],
+                "annotated_path": "D:\\DL\\outputs\\realtime_verification\\6_neutral_background\\YOLOv12.jpg"
+            }
+        }
+    }
+}

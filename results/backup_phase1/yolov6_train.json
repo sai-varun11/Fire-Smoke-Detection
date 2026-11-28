@@ -1,0 +1,8 @@
+{
+    "model": "YOLOv6",
+    "status": "Unsupported",
+    "completed_epochs": 0,
+    "requested_epochs": 50,
+    "training_time_seconds": 0.0,
+    "reason": "Requires separate Meituan YOLOv6 custom repository and dependencies; not supported in standard Ultralytics engine."
+}

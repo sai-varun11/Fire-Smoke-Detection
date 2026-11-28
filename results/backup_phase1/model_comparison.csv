@@ -1,0 +1,11 @@
+Model,Status,Completed Epochs,Precision,Recall,mAP@0.5,mAP@0.5:0.95,Fire AP,Smoke AP,FPS,Model Size,Training Time
+YOLOv8,Evaluated,50,81.87%,90.00%,91.05%,91.05%,91.83%,90.27%,9.6,6.21 MB,55m 31s
+YOLOv9,Evaluated,50,54.46%,83.33%,89.19%,81.76%,99.50%,78.88%,7.8,4.63 MB,25m 16s
+YOLOv10,Evaluated,50,98.12%,96.51%,99.50%,81.33%,99.50%,99.50%,9.2,5.55 MB,22m 5s
+YOLO26,Evaluated,50,56.48%,99.71%,91.25%,79.11%,99.50%,83.00%,10.3,5.21 MB,21m 39s
+YOLOv5,Evaluated,50,82.72%,72.60%,87.95%,73.52%,99.50%,76.40%,11.6,5.27 MB,14m 1s
+YOLO11,Evaluated,50,52.36%,95.30%,73.57%,58.13%,83.00%,64.14%,10.5,5.25 MB,21m 26s
+YOLOv12,Evaluated,50,30.44%,96.38%,45.71%,21.58%,16.13%,75.30%,5.9,5.3 MB,41m 6s
+YOLOv6,Unsupported,0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+YOLOv7,Unsupported,0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+YOLOv13,Unsupported,0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A

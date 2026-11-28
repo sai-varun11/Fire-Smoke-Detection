@@ -1,0 +1,18 @@
+{
+    "model_name": "yolo12",
+    "checkpoint": "D:\\DL\\weights\\yolo12_best.pt",
+    "split": "test",
+    "precision": 0.1035,
+    "recall": 0.8333,
+    "f1_score": 0.1841,
+    "mAP50": 0.2053,
+    "mAP50_95": 0.1044,
+    "fire_ap50": 0.1865,
+    "smoke_ap50": 0.2241,
+    "fire_ap50_95": 0.1046,
+    "smoke_ap50_95": 0.1041,
+    "inference_ms": 109.97,
+    "fps": 9.09,
+    "model_size_mb": 5.3,
+    "evaluation_dataset": "dataset_reduced (test split, 9 images)"
+}

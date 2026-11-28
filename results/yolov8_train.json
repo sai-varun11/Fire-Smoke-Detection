@@ -1,0 +1,11 @@
+{
+    "model": "YOLOv8",
+    "weight_used": "yolov8n.pt",
+    "status": "Success",
+    "completed_epochs": 50,
+    "requested_epochs": 50,
+    "training_time_seconds": 3331.42,
+    "best_checkpoint": "D:\\DL\\weights\\yolov8_best.pt",
+    "run_dir": "D:\\DL\\runs\\detect\\train_yolov8",
+    "data_yaml": "d:\\DL\\data_reduced.yaml"
+}
